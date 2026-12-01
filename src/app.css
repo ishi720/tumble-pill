@@ -1,0 +1,23 @@
+:root {
+    color-scheme: light dark;
+    --bg: light-dark(#e3f1eb, #0d1a17);
+    --stage: light-dark(#eef7f3, #12241f);
+    --ink: light-dark(#10302a, #e2f1eb);
+    --mute: light-dark(#4b6a61, #9bb8ae);
+    --line: light-dark(#c2dcd2, #27443d);
+    --chip: light-dark(#ffffff, #1a312b);
+    --acc: #e8434f;
+}
+
+* {
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 "M PLUS Rounded 1c", system-ui, sans-serif;
+    overflow-x: clip;
+}
